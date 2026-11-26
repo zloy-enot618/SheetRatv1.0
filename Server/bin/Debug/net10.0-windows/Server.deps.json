@@ -1,0 +1,96 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Server/1.0.0": {
+        "dependencies": {
+          "Net4x.MetroFramework": "1.4.0.26309"
+        },
+        "runtime": {
+          "Server.dll": {}
+        }
+      },
+      "Net4x.MetroFramework/1.4.0.26309": {
+        "dependencies": {
+          "Net4x.MetroFramework.Design": "1.4.0.26309",
+          "Net4x.MetroFramework.Fonts": "1.4.0.26309",
+          "Net4x.MetroFramework.Library": "1.4.0.26309"
+        }
+      },
+      "Net4x.MetroFramework.Design/1.4.0.26309": {
+        "dependencies": {
+          "Net4x.MetroFramework.Library": "1.4.0.26309"
+        },
+        "runtime": {
+          "lib/net10.0-windows7.0/MetroFramework.Design.dll": {
+            "assemblyVersion": "1.3.0.0",
+            "fileVersion": "1.3.0.0"
+          }
+        }
+      },
+      "Net4x.MetroFramework.Fonts/1.4.0.26309": {
+        "dependencies": {
+          "Net4x.MetroFramework.Library": "1.4.0.26309"
+        },
+        "runtime": {
+          "lib/net10.0-windows7.0/MetroFramework.Fonts.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Net4x.MetroFramework.Library/1.4.0.26309": {
+        "runtime": {
+          "lib/net10.0-windows7.0/MetroFramework.Library.dll": {
+            "assemblyVersion": "1.3.0.0",
+            "fileVersion": "1.3.0.0"
+          }
+        },
+        "resources": {
+          "lib/net10.0-windows7.0/it-it/MetroFramework.Library.resources.dll": {
+            "locale": "it-IT"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Server/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Net4x.MetroFramework/1.4.0.26309": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-eW62nHf4Xl7Aq2C3WZIhumNbfcYkjLaiuZBdhMhkGEqWpQ2ILiMOjWP4lEjlQ3/6YbAa5WN2s75gcckYJuJC1w==",
+      "path": "net4x.metroframework/1.4.0.26309",
+      "hashPath": "net4x.metroframework.1.4.0.26309.nupkg.sha512"
+    },
+    "Net4x.MetroFramework.Design/1.4.0.26309": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-HjQFD84uD6WgNTMm74TxYHCR5v3Cy7La93aslaKWgBEix9LLW/MHBfmZJ/dnXE0dx7ZZvy+MCAnNQzysx9Zo/Q==",
+      "path": "net4x.metroframework.design/1.4.0.26309",
+      "hashPath": "net4x.metroframework.design.1.4.0.26309.nupkg.sha512"
+    },
+    "Net4x.MetroFramework.Fonts/1.4.0.26309": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-7/6tBUlaJitOUijjjHXRSKu8gcMfeqD68LB1y0g7OekQMOihphqFDx1oK3OAbIYYFZYK6oTwxsmdnuA9wdKTIg==",
+      "path": "net4x.metroframework.fonts/1.4.0.26309",
+      "hashPath": "net4x.metroframework.fonts.1.4.0.26309.nupkg.sha512"
+    },
+    "Net4x.MetroFramework.Library/1.4.0.26309": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ptWwk5lWOIYRxuZVMbAol/SqP2GbJ2VoPlKCTATjYdPep6V6NR6QJK1D3l0yP0OSxhXb/ECYD6K6cwNMSAPw2g==",
+      "path": "net4x.metroframework.library/1.4.0.26309",
+      "hashPath": "net4x.metroframework.library.1.4.0.26309.nupkg.sha512"
+    }
+  }
+}

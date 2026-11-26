@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "FdWzoE+F7wg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Asus\\Desktop\\Python Test\\C#\\Basic Client Server UI\\Server\\Server.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Asus\\.nuget\\packages\\net4x.metroframework\\1.4.0.26309\\net4x.metroframework.1.4.0.26309.nupkg.sha512",
+    "C:\\Users\\Asus\\.nuget\\packages\\net4x.metroframework.design\\1.4.0.26309\\net4x.metroframework.design.1.4.0.26309.nupkg.sha512",
+    "C:\\Users\\Asus\\.nuget\\packages\\net4x.metroframework.fonts\\1.4.0.26309\\net4x.metroframework.fonts.1.4.0.26309.nupkg.sha512",
+    "C:\\Users\\Asus\\.nuget\\packages\\net4x.metroframework.library\\1.4.0.26309\\net4x.metroframework.library.1.4.0.26309.nupkg.sha512"
+  ],
+  "logs": []
+}
